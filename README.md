@@ -1,4 +1,4 @@
-# Financial Modelling and Valuation — companion Excel models
+# Financial Modelling and Valuation — companion workbooks
 
 These are the Excel workbooks for the book *Financial Modelling and Valuation: Valuing Indian companies with real data* by Prashant Kumar Jha.
 
