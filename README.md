@@ -19,6 +19,10 @@ There is one workbook for each chapter. Every workbook values a real Indian list
 | 9 | Reliance Industries | Sum of the parts | [Reliance_Ch9_SOTP.xlsx](models/ch09-reliance/Reliance_Ch9_SOTP.xlsx) |
 | 10 | UltraTech and India Cements | Acquisition: premium, synergies, deal NPV | [UltraTech_IndiaCements_Ch10_Model.xlsx](models/ch10-ultratech-india-cements/UltraTech_IndiaCements_Ch10_Model.xlsx) |
 
+## Solutions
+
+[Solutions_End_of_Chapter_Questions.xlsx](solutions/Solutions_End_of_Chapter_Questions.xlsx) answers the end-of-chapter questions and mini-cases for every chapter, one sheet per chapter. Each answer has a worked table (inputs shaded, everything else a formula) and a written explanation. Results labelled "model run" come from making the stated change in that chapter's workbook.
+
 To download one workbook, click its name and then **Download raw file**. To download them all, click **Code → Download ZIP** at the top of this page.
 
 ## How to use them
@@ -31,6 +35,6 @@ To download one workbook, click its name and then **Download raw file**. To down
 
 ## Data
 
-Company financial statements and share prices come from a commercial database of Indian company data and are shown in each workbook's Raw_Data sheets as exported. Market inputs (risk-free rate 6.84%, equity risk premium 7.0%) are explained in Chapter 1. Other sources are cited in the book.
+Company financial statements and share prices come from a commercial database of Indian company data and are shown in each workbook's Raw_Data sheets as exported. Market inputs (risk-free rate 4.97%, being the 10-year G-Sec yield of 6.84% less India's default spread of 1.87%, and an equity risk premium of 7.08%) are explained in Chapter 1. Other sources are cited in the book.
 
 These models are for learning. They are not investment advice.
